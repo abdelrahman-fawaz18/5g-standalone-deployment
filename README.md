@@ -4,6 +4,8 @@ This end-to-end 5G Standalone testbed traces traffic from a device to a private 
 
 The deployment software configures the 5G core, provisions a subscriber, and sets up primary and backup IP paths between the base station and the core. The network runs on one Ubuntu host with a software device and a simulated radio link.
 
+[Explore the interactive 5G deployment walkthrough](https://abdelrahman-elsayed.com/work/5g-standalone-deployment/)
+
 A **custom C++ probe** sends a numbered UDP request every 100 ms. **Python scripts** disable the primary link and match packets across captures to identify the first successful exchange over the backup path.
 
 <picture>
