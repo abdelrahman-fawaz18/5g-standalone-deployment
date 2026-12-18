@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="977" viewBox="0 0 520 977" role="img" aria-labelledby="title desc">
+<title id="title">Three records establish transport failover</title>
+<desc id="desc">In trial B the link guard changed p0. Both routers selected p1 within 134.050 ms. The analyzer combined the link clock, forwarding samples and packet records. Reply 303 started ten qualifying backup exchanges, with a recovery upper bound of 208.804 ms from link loss.</desc>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="520" height="977" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="20" y="22" width="44" height="44" rx="13" fill="#eaf4fb" stroke="none" stroke-width="1.5"/>
+<g transform="translate(42 44) scale(0.76)">
+<path d="M-18 0h7c6 0 3-12 13-12h15m-5-5 5 5-5 5M-11 0c6 0 3 12 13 12h15m-5-5 5 5-5 5" stroke="#0766a3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<text x="77" y="53" text-anchor="start" font-size="25" font-weight="700" fill="#142f45">Link failover in trial B</text>
+<rect x="18" y="97" width="448" height="134" rx="14" fill="#ffebef" stroke="none" stroke-width="1.5"/>
+<g transform="translate(51 128) scale(0.85)">
+<path d="M-16 1h10M7 1h10M-4-13l-4 7m13-8-3 7M-5 8l-3 6M4 8l5 6" stroke="#b52644" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<text x="83" y="135" text-anchor="start" font-size="21" font-weight="700" fill="#b52644">Link control</text>
+<text x="38" y="165" text-anchor="start" font-size="17" font-weight="600" fill="#b52644" font-family="Consolas, Courier New, monospace">transport_control.py</text>
+<text x="38" y="188" text-anchor="start" font-size="17" font-weight="600" fill="#b52644" font-family="Consolas, Courier New, monospace">transport_guard.py</text>
+<text x="38" y="215" text-anchor="start" font-size="18" font-weight="400" fill="#142f45">Disable p0 at 30 s. Restore it at 50 s.</text>
+<path d="M466 164 L491 164" stroke="#638093" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/>
+<circle cx="466" cy="164" r="4" fill="#b52644" stroke="none" stroke-width="2"/>
+<rect x="18" y="250" width="448" height="134" rx="14" fill="#eaf4fb" stroke="none" stroke-width="1.5"/>
+<g transform="translate(51 281) scale(0.85)">
+<path d="M-18 0h7c6 0 3-12 13-12h15m-5-5 5 5-5 5M-11 0c6 0 3 12 13 12h15m-5-5 5 5-5 5" stroke="#0766a3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<text x="83" y="288" text-anchor="start" font-size="21" font-weight="700" fill="#0766a3">Forwarding samples</text>
+<text x="38" y="331" text-anchor="start" font-size="17" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">transport_fib.py</text>
+<text x="38" y="368" text-anchor="start" font-size="18" font-weight="400" fill="#142f45">Both routers select p1 within 134.050 ms.</text>
+<path d="M466 317 L491 317" stroke="#638093" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/>
+<circle cx="466" cy="317" r="4" fill="#0766a3" stroke="none" stroke-width="2"/>
+<rect x="18" y="403" width="448" height="134" rx="14" fill="#e4f6ef" stroke="none" stroke-width="1.5"/>
+<g transform="translate(51 434) scale(0.85)">
+<path d="M-18-13h36v26h-36zM-18-4h36M-8-13v9M9-13v9M-11 5H6" stroke="#007562" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<text x="83" y="441" text-anchor="start" font-size="21" font-weight="700" fill="#007562">Packet captures</text>
+<text x="38" y="471" text-anchor="start" font-size="17" font-weight="600" fill="#007562" font-family="Consolas, Courier New, monospace">probe_trace.py</text>
+<text x="38" y="494" text-anchor="start" font-size="17" font-weight="600" fill="#007562" font-family="Consolas, Courier New, monospace">transport_trace.py</text>
+<text x="38" y="521" text-anchor="start" font-size="18" font-weight="400" fill="#142f45">Check both directions at both routers.</text>
+<path d="M466 470 L491 470" stroke="#638093" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/>
+<circle cx="466" cy="470" r="4" fill="#007562" stroke="none" stroke-width="2"/>
+<path d="M491 164V569H260V595" stroke="#638093" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/>
+<path d="M266.4 585 L260 595 L253.6 585" stroke="#638093" fill="#638093" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<circle cx="491" cy="317" r="4" fill="#638093" stroke="none" stroke-width="2"/>
+<circle cx="491" cy="470" r="4" fill="#638093" stroke="none" stroke-width="2"/>
+<rect x="18" y="602" width="484" height="292" rx="16" fill="#0e3349" stroke="none" stroke-width="1.5"/>
+<text x="42" y="642" text-anchor="start" font-size="20" font-weight="600" fill="#91d5ff" font-family="Consolas, Courier New, monospace">transport_incident.py</text>
+<text x="42" y="677" text-anchor="start" font-size="21" font-weight="650" fill="#ffffff">First qualifying reply</text>
+<text x="42" y="724" text-anchor="start" font-size="37" font-weight="700" fill="#b5f7db">≤ 208.804 ms</text>
+<text x="42" y="753" text-anchor="start" font-size="19" font-weight="400" fill="#dfedf5">From link loss to reply 303</text>
+<path d="M42 775 L478 775" stroke="#416375" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6"/>
+<text x="42" y="806" text-anchor="start" font-size="15" font-weight="700" fill="#a9ccdf" letter-spacing="1.45">BACKUP PATH · P1</text>
+<circle cx="54" cy="832" r="9" fill="#9be9c8" stroke="none" stroke-width="2"/>
+<text x="54" y="865" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">303</text>
+<circle cx="97.6" cy="832" r="9" fill="#66bca0" stroke="none" stroke-width="2"/>
+<circle cx="141.2" cy="832" r="9" fill="#66bca0" stroke="none" stroke-width="2"/>
+<circle cx="184.8" cy="832" r="9" fill="#66bca0" stroke="none" stroke-width="2"/>
+<circle cx="228.4" cy="832" r="9" fill="#66bca0" stroke="none" stroke-width="2"/>
+<circle cx="272" cy="832" r="9" fill="#66bca0" stroke="none" stroke-width="2"/>
+<circle cx="315.6" cy="832" r="9" fill="#66bca0" stroke="none" stroke-width="2"/>
+<circle cx="359.2" cy="832" r="9" fill="#66bca0" stroke="none" stroke-width="2"/>
+<circle cx="402.8" cy="832" r="9" fill="#66bca0" stroke="none" stroke-width="2"/>
+<circle cx="446.40000000000003" cy="832" r="9" fill="#9be9c8" stroke="none" stroke-width="2"/>
+<text x="446.40000000000003" y="865" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">312</text>
+<text x="260" y="866" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">10 consecutive exchanges</text>
+<text x="22" y="934" text-anchor="start" font-size="18" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">transport_series.py</text>
+<text x="250" y="934" text-anchor="start" font-size="18" font-weight="400" fill="#466176">Compare trials A, B and C.</text>
+</g>
+</svg>

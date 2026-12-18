@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="898" viewBox="0 0 520 898" role="img" aria-labelledby="title desc">
+<title id="title">Five seconds without N3 uplink traffic at the server</title>
+<desc id="desc">n3_control.py authorizes the interruption and n3_guard.py blocks GTP-U at the base station from 30 to 35 seconds. The original signaling association, PDU session, tunnel identifiers and primary route persist. Both trials count reply 352 as the first recovery reply after rule removal.</desc>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="520" height="898" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="20" y="22" width="44" height="44" rx="13" fill="#eaf4fb" stroke="none" stroke-width="1.5"/>
+<g transform="translate(42 44) scale(0.76)">
+<path d="M-16 1h8l5-14 7 26L9-1h8" stroke="#0766a3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<text x="77" y="53" text-anchor="start" font-size="25" font-weight="700" fill="#142f45">N3 interruption and recovery</text>
+<text x="22" y="106" text-anchor="start" font-size="18" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">n3_control.py</text>
+<text x="203" y="106" text-anchor="start" font-size="19" font-weight="400" fill="#142f45">Confirm a healthy baseline.</text>
+<text x="22" y="141" text-anchor="start" font-size="18" font-weight="600" fill="#b52644" font-family="Consolas, Courier New, monospace">n3_guard.py</text>
+<text x="203" y="141" text-anchor="start" font-size="19" font-weight="400" fill="#142f45">Block GTP-U at the gNB.</text>
+<rect x="152" y="211" width="213" height="345" rx="0" fill="#fff2f3" stroke="none" stroke-width="1.5"/>
+<path d="M152 206 L152 556" stroke="#d47c8e" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" stroke-dasharray="5 5"/>
+<path d="M365 206 L365 556" stroke="#d47c8e" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" stroke-dasharray="5 5"/>
+<text x="152" y="194" text-anchor="middle" font-size="21" font-weight="700" fill="#b52644">30 s</text>
+<text x="365" y="194" text-anchor="middle" font-size="21" font-weight="700" fill="#007562">35 s</text>
+<text x="91" y="235" text-anchor="middle" font-size="18" font-weight="600" fill="#466176">Before</text>
+<text x="258.5" y="235" text-anchor="middle" font-size="19" font-weight="700" fill="#b52644">5 s block</text>
+<text x="427.5" y="235" text-anchor="middle" font-size="18" font-weight="600" fill="#466176">After</text>
+<rect x="19" y="271" width="482" height="31" rx="6" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="25" y="295" text-anchor="start" font-size="20" font-weight="700" fill="#142f45">N3 uplink</text>
+<text x="495" y="295" text-anchor="end" font-size="18" font-weight="400" fill="#466176">UDP 2152</text>
+<path d="M30 331 L152 331" stroke="#007562" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="6"/>
+<circle cx="152" cy="331" r="6" fill="#ffffff" stroke="#b52644" stroke-width="3"/>
+<path d="M365 331 L490 331" stroke="#007562" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="6"/>
+<circle cx="365" cy="331" r="6" fill="#ffffff" stroke="#007562" stroke-width="3"/>
+<text x="258.5" y="337" text-anchor="middle" font-size="18" font-weight="700" fill="#b52644">Uplink blocked</text>
+<rect x="19" y="368" width="482" height="31" rx="6" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="25" y="392" text-anchor="start" font-size="20" font-weight="700" fill="#142f45">Session identity</text>
+<text x="495" y="392" text-anchor="end" font-size="17" font-weight="600" fill="#007562" font-family="Consolas, Courier New, monospace">n3_trace.py</text>
+<path d="M30 428 L490 428" stroke="#007562" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+<circle cx="152" cy="428" r="6" fill="#ffffff" stroke="#007562" stroke-width="3"/>
+<circle cx="365" cy="428" r="6" fill="#ffffff" stroke="#007562" stroke-width="3"/>
+<rect x="169.5" y="412" width="178" height="32" rx="16" fill="#ffffff" stroke="#007562" stroke-width="1.5"/>
+<text x="258.5" y="434" text-anchor="middle" font-size="17" font-weight="650" fill="#007562">Same session</text>
+<rect x="19" y="465" width="482" height="31" rx="6" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="25" y="489" text-anchor="start" font-size="20" font-weight="700" fill="#142f45">Primary route</text>
+<text x="495" y="489" text-anchor="end" font-size="17" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">transport_trace.py</text>
+<path d="M30 525 L490 525" stroke="#0766a3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+<circle cx="152" cy="525" r="6" fill="#ffffff" stroke="#0766a3" stroke-width="3"/>
+<circle cx="365" cy="525" r="6" fill="#ffffff" stroke="#0766a3" stroke-width="3"/>
+<rect x="169.5" y="509" width="178" height="32" rx="16" fill="#ffffff" stroke="#0766a3" stroke-width="1.5"/>
+<text x="258.5" y="531" text-anchor="middle" font-size="17" font-weight="650" fill="#0766a3">p0 retained</text>
+<text x="22" y="598" text-anchor="start" font-size="19" font-weight="400" fill="#142f45">The signaling association, PDU session and</text>
+<text x="22" y="624" text-anchor="start" font-size="19" font-weight="400" fill="#142f45">tunnel IDs stayed the same in both trials.</text>
+<rect x="18" y="650" width="484" height="178" rx="14" fill="#e4f6ef" stroke="none" stroke-width="1.5"/>
+<text x="39" y="686" text-anchor="start" font-size="19" font-weight="600" fill="#007562" font-family="Consolas, Courier New, monospace">n3_trace.py</text>
+<text x="39" y="720" text-anchor="start" font-size="22" font-weight="700" fill="#142f45">Rule removal to reply 352</text>
+<text x="39" y="758" text-anchor="start" font-size="21" font-weight="700" fill="#007562">A   ≤ 104.305 ms</text>
+<text x="264" y="758" text-anchor="start" font-size="21" font-weight="700" fill="#007562">B   ≤ 105.270 ms</text>
+<text x="39" y="799" text-anchor="start" font-size="18" font-weight="400" fill="#142f45">Reply 361 confirms the ten-reply sequence.</text>
+<text x="260" y="870" text-anchor="middle" font-size="17" font-weight="400" fill="#466176">Event order shown. Spacing is schematic.</text>
+</g>
+</svg>

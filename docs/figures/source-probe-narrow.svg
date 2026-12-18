@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="777" viewBox="0 0 520 777" role="img" aria-labelledby="title desc">
+<title id="title">The round trip for request 303</title>
+<desc id="desc">The UE encodes the payload before the timer starts. socket.cpp samples the same UE clock just before sendto and just after recvmsg. echo.cpp returns the same 128 bytes. wire.cpp and exchange.cpp validate and classify the reply. Trial B RTT was 9.836 ms.</desc>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="520" height="777" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="20" y="22" width="44" height="44" rx="13" fill="#eaf4fb" stroke="none" stroke-width="1.5"/>
+<g transform="translate(42 44) scale(0.76)">
+<path d="M0-16a16 16 0 1 1 0 32a16 16 0 1 1 0-32M0-9V0l7 4" stroke="#0766a3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<text x="77" y="53" text-anchor="start" font-size="25" font-weight="700" fill="#142f45">Request 303 in link trial B</text>
+<rect x="18" y="93" width="274" height="65" rx="12" fill="#eaf4fb" stroke="none" stroke-width="1.5"/>
+<text x="155" y="120" text-anchor="middle" font-size="20" font-weight="700" fill="#0766a3">UE · sender.cpp</text>
+<text x="155" y="145" text-anchor="middle" font-size="18" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">socket.cpp</text>
+<rect x="316" y="93" width="186" height="65" rx="12" fill="#fff2db" stroke="none" stroke-width="1.5"/>
+<text x="341" y="120" text-anchor="start" font-size="20" font-weight="700" fill="#965006">Echo server</text>
+<text x="341" y="146" text-anchor="start" font-size="18" font-weight="600" fill="#965006" font-family="Consolas, Courier New, monospace">echo.cpp</text>
+<path d="M130 158 L130 311" stroke="#c7d7e0" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" stroke-dasharray="5 5"/>
+<path d="M446 158 L446 311" stroke="#c7d7e0" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" stroke-dasharray="5 5"/>
+<path d="M130 311 L130 509" stroke="#0766a3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+<path d="M446 311 L446 509" stroke="#965006" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M130 509 L130 553" stroke="#c7d7e0" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="5 5"/>
+<text x="148" y="205" text-anchor="start" font-size="18" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">wire.cpp</text>
+<text x="148" y="232" text-anchor="start" font-size="19" font-weight="400" fill="#142f45">Encode before timing.</text>
+<text x="148" y="259" text-anchor="start" font-size="19" font-weight="400" fill="#466176">128 bytes · sequence 303</text>
+<circle cx="130" cy="195" r="5" fill="#ffffff" stroke="#0766a3" stroke-width="3"/>
+<path d="M135 311 L440 311" stroke="#0766a3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5"/>
+<path d="M428.75 303.8 L440 311 L428.75 318.2" stroke="#0766a3" fill="#0766a3" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M441 509 L136 509" stroke="#007562" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5"/>
+<path d="M147.25 516.2 L136 509 L147.25 501.8" stroke="#007562" fill="#007562" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<circle cx="130" cy="311" r="7" fill="#0766a3" stroke="#ffffff" stroke-width="2"/>
+<circle cx="446" cy="311" r="6" fill="#965006" stroke="#ffffff" stroke-width="2"/>
+<circle cx="130" cy="509" r="7" fill="#007562" stroke="#ffffff" stroke-width="2"/>
+<circle cx="446" cy="509" r="6" fill="#965006" stroke="#ffffff" stroke-width="2"/>
+<path d="M115 311H25V509H115" stroke="#142f45" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<rect x="10" y="359" width="111" height="102" rx="14" fill="#0e3349" stroke="none" stroke-width="1.5"/>
+<text x="72" y="387" text-anchor="middle" font-size="16" font-weight="700" fill="#c3e2f3">UE RTT</text>
+<text x="72" y="419" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">9.836</text>
+<text x="72" y="443" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">ms</text>
+<text x="288" y="297" text-anchor="middle" font-size="19" font-weight="700" fill="#0766a3">UDP request</text>
+<text x="288" y="495" text-anchor="middle" font-size="17" font-weight="700" fill="#007562">128 bytes returned unchanged</text>
+<text x="146" y="344" text-anchor="start" font-size="19" font-weight="600" fill="#0766a3">t₀  Before sendto</text>
+<text x="429" y="403" text-anchor="end" font-size="18" font-weight="600" fill="#965006">Check sender, run ID</text>
+<text x="429" y="428" text-anchor="end" font-size="18" font-weight="600" fill="#965006">and packet format</text>
+<text x="146" y="543" text-anchor="start" font-size="19" font-weight="600" fill="#007562">t₁  After recvmsg</text>
+<text x="260" y="590" text-anchor="middle" font-size="21" font-weight="700" fill="#142f45">RTT = t₁ − t₀ on the UE clock</text>
+<rect x="18" y="615" width="484" height="144" rx="12" fill="#f4f7fa" stroke="none" stroke-width="1.5"/>
+<text x="37" y="649" text-anchor="start" font-size="18" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">wire.cpp</text>
+<text x="37" y="676" text-anchor="start" font-size="18" font-weight="400" fill="#142f45">Check the reply against the original bytes.</text>
+<text x="37" y="710" text-anchor="start" font-size="18" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">exchange.cpp</text>
+<text x="37" y="737" text-anchor="start" font-size="18" font-weight="400" fill="#142f45">The first valid reply is timely if RTT ≤ 2 s.</text>
+</g>
+</svg>

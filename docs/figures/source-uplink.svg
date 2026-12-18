@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="656" viewBox="0 0 1040 656" role="img" aria-labelledby="title desc">
+<title id="title">Two concurrent streams share one 5G session</title>
+<desc id="desc">One-way UDP load and round-trip echo probes traverse the same session on the primary path. The four 1 Mbit/s runs each delivered 7,500 of 7,500 background datagrams and 600 of 600 probes on time in the central minute. load_review.py compares delivery with probe RTT.</desc>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1040" height="656" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="30" y="22" width="57" height="57" rx="13" fill="#eaf4fb" stroke="none" stroke-width="1.5"/>
+<g transform="translate(58.5 50) scale(1)">
+<path d="M-16-8h31l-6-6m6 6-6 6M16 8h-31l6-6m-6 6 6 6" stroke="#0766a3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<text x="104" y="60" text-anchor="start" font-size="33" font-weight="700" fill="#142f45">Two streams share one 5G session</text>
+<text x="1006" y="56" text-anchor="end" font-size="16" font-weight="700" fill="#466176" letter-spacing="1.45">UPLINK SERIES</text>
+<text x="35" y="113" text-anchor="start" font-size="20" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">load_series.py  +  load_profile.py</text>
+<text x="1003" y="113" text-anchor="end" font-size="21" font-weight="600" fill="#142f45">Four runs at 1 Mbit/s on the primary path</text>
+<rect x="31" y="144" width="467" height="290" rx="15" fill="#eaf4fb" stroke="none" stroke-width="1.5"/>
+<text x="264.5" y="184" text-anchor="middle" font-size="24" font-weight="700" fill="#0766a3">Background load</text>
+<text x="264.5" y="219" text-anchor="middle" font-size="19" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">load_runtime.py</text>
+<g transform="translate(111 263) scale(0.86)">
+<path d="M-7-18h14q4 0 4 4v28q0 4-4 4h-14q-4 0-4-4v-28q0-4 4-4zM-3 13h6m-6-26h6" stroke="#0766a3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<g transform="translate(418 263) scale(0.86)">
+<path d="M-18-15h36v12h-36zM-18 3h36v12h-36zM-12-9h2m5 0h2m-9 18h2m5 0h2" stroke="#0766a3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<path d="M134 263 L393 263" stroke="#0766a3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<path d="M383 256.6 L393 263 L383 269.4" stroke="#0766a3" fill="#0766a3" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="264.5" y="313" text-anchor="middle" font-size="20" font-weight="500" fill="#142f45">1,000-byte UDP payloads</text>
+<text x="264.5" y="345" text-anchor="middle" font-size="19" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">load_trace.py</text>
+<text x="264.5" y="382" text-anchor="middle" font-size="28" font-weight="700" fill="#0766a3">7,500 / 7,500</text>
+<text x="264.5" y="412" text-anchor="middle" font-size="19" font-weight="600" fill="#142f45">datagrams received</text>
+<path d="M264.5 434v26H520" stroke="#638093" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+<rect x="542" y="144" width="467" height="290" rx="15" fill="#e4f6ef" stroke="none" stroke-width="1.5"/>
+<text x="775.5" y="184" text-anchor="middle" font-size="24" font-weight="700" fill="#007562">Service probe</text>
+<text x="775.5" y="219" text-anchor="middle" font-size="19" font-weight="600" fill="#007562" font-family="Consolas, Courier New, monospace">sender.cpp</text>
+<g transform="translate(622 263) scale(0.86)">
+<path d="M-7-18h14q4 0 4 4v28q0 4-4 4h-14q-4 0-4-4v-28q0-4 4-4zM-3 13h6m-6-26h6" stroke="#007562" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<g transform="translate(929 263) scale(0.86)">
+<path d="M-18-15h36v12h-36zM-18 3h36v12h-36zM-12-9h2m5 0h2m-9 18h2m5 0h2" stroke="#007562" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<path d="M645 254 L904 254" stroke="#007562" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<path d="M894 247.6 L904 254 L894 260.4" stroke="#007562" fill="#007562" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M904 273 L645 273" stroke="#007562" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<path d="M655 279.4 L645 273 L655 266.6" stroke="#007562" fill="#007562" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="775.5" y="313" text-anchor="middle" font-size="20" font-weight="500" fill="#142f45">128 bytes per probe  ·  10 probes/s</text>
+<text x="775.5" y="345" text-anchor="middle" font-size="19" font-weight="600" fill="#007562" font-family="Consolas, Courier New, monospace">probe_trace.py</text>
+<text x="775.5" y="382" text-anchor="middle" font-size="28" font-weight="700" fill="#007562">600 / 600</text>
+<text x="775.5" y="412" text-anchor="middle" font-size="19" font-weight="600" fill="#142f45">timely replies</text>
+<path d="M775.5 434v26H520" stroke="#638093" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+<path d="M520 460 L520 481" stroke="#638093" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.7"/>
+<path d="M525.6 472.25 L520 481 L514.4 472.25" stroke="#638093" fill="#638093" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<rect x="31" y="488" width="978" height="104" rx="14" fill="#0e3349" stroke="none" stroke-width="1.5"/>
+<text x="58" y="527" text-anchor="start" font-size="21" font-weight="600" fill="#92d6fa" font-family="Consolas, Courier New, monospace">load_review.py</text>
+<text x="58" y="563" text-anchor="start" font-size="21" font-weight="600" fill="#ffffff">Compare delivery and probe round-trip time.</text>
+<path d="M617 504 L617 576" stroke="#426479" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6"/>
+<text x="654" y="525" text-anchor="start" font-size="20" font-weight="600" fill="#a9cfdf">Probe RTT range · 60 s p95</text>
+<text x="654" y="564" text-anchor="start" font-size="29" font-weight="700" fill="#a9f5d6">7.662–8.370 ms</text>
+<text x="520" y="631" text-anchor="middle" font-size="20" font-weight="400" fill="#466176">Counts are per run, from second 15 to second 75 of each 90-second deployment.</text>
+</g>
+</svg>

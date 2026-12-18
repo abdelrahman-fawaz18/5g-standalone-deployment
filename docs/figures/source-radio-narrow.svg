@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="772" viewBox="0 0 520 772" role="img" aria-labelledby="title desc">
+<title id="title">From radio configuration to a 5G session</title>
+<desc id="desc">rfsim_config.py configures n78 and rfsim.py starts the radio peers. The gNB sets up N2 with the AMF. UE radio access, NAS registration and IPv4 session setup follow. rfsim_trace.py correlates UE log milestones with NGAP signaling.</desc>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="520" height="772" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="20" y="22" width="44" height="44" rx="13" fill="#eaf4fb" stroke="none" stroke-width="1.5"/>
+<g transform="translate(42 44) scale(0.76)">
+<path d="M0-8l-7 25m7-25 7 25M-4 7h8M-7 17h14M-7-15a11 11 0 0 0 0 14M7-15a11 11 0 0 1 0 14M-12-19a17 17 0 0 0 0 22M12-19a17 17 0 0 1 0 22" stroke="#0766a3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<text x="77" y="53" text-anchor="start" font-size="25" font-weight="700" fill="#142f45">Radio access and registration</text>
+<rect x="18" y="86" width="484" height="87" rx="12" fill="#f4f7fa" stroke="none" stroke-width="1.5"/>
+<text x="32" y="118" text-anchor="start" font-size="18" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">rfsim_config.py</text>
+<text x="234" y="118" text-anchor="start" font-size="19" font-weight="400" fill="#142f45">n78 · 106 PRBs · TDD</text>
+<text x="32" y="151" text-anchor="start" font-size="18" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">rfsim.py</text>
+<text x="234" y="151" text-anchor="start" font-size="19" font-weight="400" fill="#142f45">Start the radio pair</text>
+<path d="M71 249 L71 612" stroke="#c7d7e0" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="6 6"/>
+<rect x="19.5" y="199" width="103" height="51" rx="11" fill="#eaf4fb" stroke="none" stroke-width="1.5"/>
+<text x="71" y="231" text-anchor="middle" font-size="21" font-weight="700" fill="#0766a3">UE</text>
+<path d="M252 249 L252 612" stroke="#c7d7e0" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="6 6"/>
+<rect x="188.5" y="199" width="127" height="51" rx="11" fill="#e4f6ef" stroke="none" stroke-width="1.5"/>
+<text x="252" y="231" text-anchor="middle" font-size="21" font-weight="700" fill="#007562">gNB</text>
+<path d="M443 249 L443 612" stroke="#c7d7e0" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="6 6"/>
+<rect x="381" y="199" width="124" height="51" rx="11" fill="#fff2db" stroke="none" stroke-width="1.5"/>
+<text x="443" y="231" text-anchor="middle" font-size="21" font-weight="700" fill="#965006">5G core</text>
+<text x="347.5" y="291" text-anchor="middle" font-size="18" font-weight="600" fill="#142f45">NG Setup</text>
+<text x="347.5" y="313" text-anchor="middle" font-size="16" font-weight="400" fill="#466176">gNB ↔ AMF</text>
+<path d="M255 323 L440 323" stroke="#965006" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<path d="M432.5 318.2 L440 323 L432.5 327.8" stroke="#965006" fill="#965006" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M262.5 327.8 L255 323 L262.5 318.2" stroke="#965006" fill="#965006" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="161.5" y="365" text-anchor="middle" font-size="18" font-weight="600" fill="#142f45">Radio access</text>
+<text x="161.5" y="387" text-anchor="middle" font-size="16" font-weight="400" fill="#466176">Sync and RRC</text>
+<path d="M74 397 L249 397" stroke="#0766a3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<path d="M241.5 392.2 L249 397 L241.5 401.8" stroke="#0766a3" fill="#0766a3" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M81.5 401.8 L74 397 L81.5 392.2" stroke="#0766a3" fill="#0766a3" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<rect x="134" y="425" width="246" height="52" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="257" y="450" text-anchor="middle" font-size="18" font-weight="600" fill="#142f45">NAS registration via the gNB</text>
+<text x="257" y="472" text-anchor="middle" font-size="16" font-weight="400" fill="#466176">UE and AMF</text>
+<path d="M74 482 L440 482" stroke="#007562" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<path d="M432.5 477.2 L440 482 L432.5 486.8" stroke="#007562" fill="#007562" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M81.5 486.8 L74 482 L81.5 477.2" stroke="#007562" fill="#007562" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<circle cx="252" cy="482" r="5" fill="#ffffff" stroke="#007562" stroke-width="3"/>
+<rect x="134" y="513" width="246" height="52" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="257" y="538" text-anchor="middle" font-size="18" font-weight="600" fill="#142f45">IPv4 PDU session setup</text>
+<text x="257" y="560" text-anchor="middle" font-size="16" font-weight="400" fill="#466176">UE and core</text>
+<path d="M74 570 L440 570" stroke="#007562" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<path d="M432.5 565.2 L440 570 L432.5 574.8" stroke="#007562" fill="#007562" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M81.5 574.8 L74 570 L81.5 565.2" stroke="#007562" fill="#007562" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<circle cx="252" cy="570" r="5" fill="#ffffff" stroke="#007562" stroke-width="3"/>
+<rect x="18" y="614" width="484" height="140" rx="12" fill="#eaf4fb" stroke="none" stroke-width="1.5"/>
+<text x="38" y="647" text-anchor="start" font-size="20" font-weight="600" fill="#0766a3" font-family="Consolas, Courier New, monospace">rfsim_trace.py</text>
+<text x="38" y="681" text-anchor="start" font-size="19" font-weight="400" fill="#142f45">Verify Registration Complete in the UE log.</text>
+<text x="38" y="706" text-anchor="start" font-size="19" font-weight="400" fill="#142f45">Check NGAP setup and session signaling</text>
+<text x="38" y="731" text-anchor="start" font-size="19" font-weight="400" fill="#142f45">on the N2 interface.</text>
+</g>
+</svg>
